@@ -1,17 +1,15 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&animation=fadeIn&fontAlignY=38&fontAlign=50" width="100%"/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=F75C7E&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Hi+there!+I'm+Aneminyene Jimmy+👋;I'm+a+Full stack+and+Frontend developer;Building things on the internet" alt="Typing SVG"/>
-<br/>
-<img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="300"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Aneminyene%20Jimmy&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&fontAlign=50" width="100%"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&width=650&height=50&lines=Full-Stack+%26+Frontend+Developer;Building+things+on+the+internet" alt="Typing SVG" />
+  <br/>
+  <img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="280"/>
 </div>
 
 ## ⌨️ About Me
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Full%20stack%20%26%20Frontend%20developer%3BBuilding%20things%20on%20the%20internet" alt="Typing SVG" />
-  </a>
-</p>
+- 🔭 Currently building full-stack web apps, interactive browser games, and AI tools
+- 🌱 Focused on **TypeScript, React, Next.js, and Python**
+- ⚡ Ask me about frontend architecture, UI engineering, and shipping fast MVPs
 
 ## 🤝 Connect with me
 
@@ -34,8 +32,10 @@
 ## 📊 My GitHub Stats
 
 <div align="center">
-  <img src="https://github-readmeapp.vercel.app/api?username=Aneminyene&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=Aneminyene&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aneminyene&theme=tokyonight" width="85%"/>
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aneminyene&theme=tokyonight" height="165"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aneminyene&theme=tokyonight" height="165"/>
 </div>
 
 ## 💡 Top Languages
@@ -52,11 +52,7 @@
 
 ## 🧪 Featured Projects
 
-<div align="center">
-  <a href="https://github.com/Aneminyene/Aneminyene">
-    <img src="https://github-readmeapp.vercel.app/api/pin/?username=Aneminyene&repo=Aneminyene&theme=tokyonight&hide_border=true"/>
-  </a>
-  <a href="https://github.com/Aneminyene/gambit-deck">
-    <img src="https://github-readmeapp.vercel.app/api/pin/?username=Aneminyene&repo=gambit-deck&theme=tokyonight&hide_border=true"/>
-  </a>
-</div>
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Gambit Deck** | Single-player progression deckbuilder chess game | `TypeScript` `React` | [Source Code](https://github.com/Aneminyene/gambit-deck) |
+| **Ledger Fx** | Group expense splitter ledger | `Typescript` `Javascript` `Html` | [Source Code](https://github.com/Aneminyene/ledger-fx) |

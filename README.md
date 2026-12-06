@@ -56,3 +56,4 @@
 | :--- | :--- | :--- | :--- |
 | **Gambit Deck** | Single-player progression deckbuilder chess game | `TypeScript` `React` | [Source Code](https://github.com/Aneminyene/gambit-deck) |
 | **Ledger Fx** | Group expense splitter ledger | `Typescript` `Javascript` `Html` | [Source Code](https://github.com/Aneminyene/ledger-fx) |
+| **Keyboard Triage Inbox** | High-density, keyboard-driven support triage inbox  | `Typescript` `React` `Zustand` | [Source Code](https://github.com/Aneminyene/keyboard-triage-inbox) |

@@ -58,3 +58,4 @@
 | **Ledger Fx** | Group expense splitter ledger | `Typescript` `Javascript` `Html` | [Source Code](https://github.com/Aneminyene/ledger-fx) |
 | **Keyboard Triage Inbox** | High-density, keyboard-driven support triage inbox  | `Typescript` `React` `Zustand` | [Source Code](https://github.com/Aneminyene/keyboard-triage-inbox) |
 | **Ledgerly** | Full-stack personal expense and budget tracker  | `Typescript` `Next.js` `Tailwind-CSS` | [Source Code](https://github.com/Aneminyene/ledgerly) |
+| **Gridwalker sudoku** | Classic and tactical roguelike sudoku web game  | `Typescript` `React` `Zustand` | [Source Code](https://github.com/Aneminyene/gridwalker-sudoku) |
